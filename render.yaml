@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: agrodesk-nuvem-relay
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: AGRODESK_FARM_KEY
+        value: ""
